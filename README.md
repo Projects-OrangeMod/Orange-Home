@@ -1,2 +1,2 @@
-# PotentiaMod's New Home
-The new main home page for PotentiaMod, which has community-made projects and other content.
+# OrangeMod's Home Page
+The main home page for OrangeMod, which has community-made projects and other content.
